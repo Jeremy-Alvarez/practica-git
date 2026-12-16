@@ -1,2 +1,2 @@
-#mis notas de git
-#esta es otra linea de notas
+# Mis notas de git
+# Esta es otra linea de notas
