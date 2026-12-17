@@ -1,4 +1,4 @@
-# Mis notas de git
+# Mis notas de git y github
 # Esta es otra linea de notas
 # prueba de git push
 # linea desde github
